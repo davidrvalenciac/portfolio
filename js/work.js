@@ -142,7 +142,7 @@ window.PORTFOLIO = {
       did: 'Redesigned the landing page to convert, with copy that speaks to the audience’s pain points using the PAS and SPIN methods. Result: three new clients at $3,500 each.' },
     { name: 'TimeForge', kind: 'SaaS · Labor management', year: '2025–2026', url: 'https://timeforge.com/', img: I + 'web-timeforge.webp', built: 'WordPress',
       did: 'Redesigned key sections of the site and built new landing pages. I reworked the visual assets so every page looks consistent and follows the brand guidelines.' },
-    { name: 'Course Creation Boutique', kind: 'Agency · Course creators', year: '2023–2026', url: 'https://coursecreationboutique.com/', img: I + 'web-ccb.webp', built: 'WordPress',
+    { name: 'Course Creation Boutique', kind: 'Agency · Course creators', year: '2023–2025', url: 'https://coursecreationboutique.com/', img: I + 'web-ccb.webp', built: 'WordPress',
       did: 'Designed and built the entire website and moved it to a single platform, which removed 95% of the agency’s third-party tool costs within three months.' },
     { name: 'Pawbook', kind: 'Marketplace · Pet care', year: '2025', url: 'https://officialpawbook.com/', img: I + 'web-pawbooks.webp', built: 'WordPress',
       did: 'Built a two-sided marketplace for dog care, similar to Airbnb: vendors create their own listings, and buyers book and pay on the platform. Three developers had tried before me without finishing it.' },
@@ -157,10 +157,8 @@ window.PORTFOLIO = {
   /* EXPERIENCE */
   experience: [
     { role: 'Marketing Specialist', org: 'TimeForge', note: 'US software company · Remote', date: 'Jun 2025 – Present' },
-    { role: 'Founder & Growth Partner', org: 'BlueCode Studios', note: 'Web studio · Remote', date: 'May 2025 – Present' },
-    { role: 'Marketing Specialist', org: 'Course Creation Boutique', note: 'US agency · Part-time, remote', date: 'Oct 2023 – Oct 2026' },
-    { role: 'Marketing Specialist', org: 'Uassist.ME', note: 'Multiple client accounts · Remote', date: 'Nov 2023 – May 2025' },
-    { role: 'Website Designer & Marketing Specialist', org: 'Freelance', note: 'Shopify, WordPress', date: 'Oct 2019 – Sep 2023' },
+    { role: 'Marketing Specialist', org: 'Course Creation Boutique', note: 'US agency · Part-time, remote', date: 'Oct 2023 – May 2025' },
+    { role: 'Marketing Specialist', org: 'Uassist.ME', note: 'Multiple client accounts · Shopify, WordPress · Remote', date: 'Sep 2022 – Sep 2023' },
   ],
 
   /* 11 · CERTIFICATIONS — `img` is the certificate image opened by "View Certificate". */
