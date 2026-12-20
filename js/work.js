@@ -25,6 +25,7 @@ window.PORTFOLIO = {
   /* 00 · AI VIDEO ADS — add new ads to this list.
      To add one: drop the .mp4 and a poster .webp in assets/video/ and copy a line. */
   aiAds: [
+    { type: 'video', src: V + 'ai-highticket-leo-spec.mp4', poster: V + 'ai-highticket-leo-spec.webp', ar: 1.7778, label: 'Leo · Animated spec ad', tag: 'AI animated ad', dur: '0:52' },
     { type: 'video', src: V + 'timeforge-vsl.mp4', poster: V + 'timeforge-vsl.webp', ar: 1.7778, label: 'TimeForge · VSL', tag: 'Motion VSL', dur: '1:50' },
     { type: 'video', src: V + 'ai-timeforge-ad01.mp4', poster: V + 'ai-timeforge-ad01.webp', ar: 0.8, label: 'TimeForge · AD01', tag: 'AI ad', dur: '0:26' },
     { type: 'video', src: V + 'ai-frothy-carwash.mp4', poster: V + 'ai-frothy-carwash.webp', ar: 0.5625, label: 'Frothy Car Wash', tag: 'AI ad', dur: '0:14' },
