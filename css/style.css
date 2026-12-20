@@ -238,6 +238,12 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .ai__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.9rem, 1.6vw, 1.5rem); }
 .ai__grid .card:first-child { grid-column: 1 / -1; width: min(100%, 34rem); }
 .ai__grid .card:first-child:nth-last-child(n + 2) { margin-bottom: clamp(.5rem, 1.5vw, 1.5rem); }
+/* Desktop: masonry columns so videos of different shapes stack without empty gaps. */
+@media (min-width: 1001px) {
+  .ai__grid { display: block; columns: 2; column-gap: clamp(.9rem, 1.6vw, 1.5rem); }
+  .ai__grid > * { break-inside: avoid; margin-bottom: clamp(.9rem, 1.6vw, 1.5rem); }
+  .ai__grid .card:first-child { column-span: all; }
+}
 .ai { padding-bottom: clamp(2.5rem, 5vw, 5rem); }
 .ai-cost { padding-bottom: var(--section); }
 .ai__cost { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.5rem, 6vw, 7rem); align-items: center; padding-top: clamp(2rem, 4vw, 4rem); border-top: 1px solid var(--line); }
